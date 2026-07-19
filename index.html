@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> بازی حافظه میوه‌ای</title>
+   <link rel="stylesheet" href="./Master/Css/Style.css">
+</head>
+<body>
+
+    <!-- ===== GAME WRAPPER ===== -->
+    <div class="game-wrapper">
+        <!-- HEADER -->
+        <div class="header">
+            <div class="title">
+                 <span>حافظه‌ی میوه‌ای</span>
+            </div>
+            <div class="stats">
+                <span>
+                    <span class="label">تلاش</span>
+                    <span class="value" id="attempts">0</span>
+                </span>
+                <span class="stat-divider"></span>
+                <span>
+                    <span class="label">تطابق</span>
+                    <span class="value" id="matches">0</span>
+                    <span style="color:rgba(255,255,255,0.2);">/ 8</span>
+                </span>
+                <span class="stat-divider"></span>
+                <span>
+                    <span class="label">⏱️</span>
+                    <span class="value time" id="timer">00</span>
+                </span>
+            </div>
+        </div>
+
+        <!-- BOARD -->
+        <div class="board" id="board"></div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            <div class="message" id="message">
+                 !کارت‌ها را برگردان و جفت‌های مشابه را پیدا کن
+            </div>
+            <div class="actions">
+                <button class="btn" id="resetBtn"> بازی جدید</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== WIN OVERLAY ===== -->
+    <div class="win-overlay" id="winOverlay">
+        <div class="win-card">
+            <span class="trophy">🏆</span>
+            <h2>تبریک! برنده شدی!</h2>
+            <p>تمامی جفت‌ها را با <span id="winAttempts" style="color:#a78bfa;font-weight:600;"></span> تلاش پیدا کردی.</p>
+            <div class="stats-final">
+                <div>
+                    <span class="num" id="winTime">00</span>
+                    <span class="lbl">زمان (ثانیه)</span>
+                </div>
+                <div>
+                    <span class="num" id="winAttemptsNum">0</span>
+                    <span class="lbl">تعداد تلاش</span>
+                </div>
+            </div>
+            <button class="btn" id="playAgainBtn"> دوباره بازی کن</button>
+        </div>
+    </div>
+
+</body>
+<script src="./Master/Js/script.js"></script>
+</html>
